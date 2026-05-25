@@ -1,0 +1,359 @@
+@media (max-width: 575.98px) {
+    .navbar-toggler i{
+        color: #FFF;
+    }
+    .navbar-toggler{
+        border: 0;
+    }
+    .navbar-nav {
+        margin-left: 0px;
+        background: #202026;
+        text-align: center;
+    }
+    .navbar-nav .nav-link {
+        padding: 8px 15px!important;
+    }
+    .btn-main a {
+       padding: 6px 10px;
+       font-size: 14px;
+    }
+    .nav-btn{
+        margin-bottom: 10px;
+    }
+    .header-main h1 {
+      font-size: 50px;
+      line-height: 50px;
+      padding-top: 10px!important;
+    }
+    .header-main h4 {
+        padding-top: 70px;
+    }
+    .header-main p::before {
+      bottom: 104px;
+    }
+    .header-main p {
+      padding-bottom: 70px;
+    }
+    .headline-item {
+      padding-top: 70px;
+    }
+    .headline-box1 {
+       margin-bottom: 20px;
+    }
+    .headline-item h2{
+       font-size: 30px;
+    }
+    .headline-main {
+       padding-bottom: 70px;
+    }
+    .line h2 {
+       font-size: 36px;
+       padding-bottom: 40px;
+       line-height: 30px;
+    }
+    
+    .line p {
+       padding-bottom: 20px;
+    }
+    .btn {
+      padding-bottom: 20px;
+      padding-top: 50px;
+    }
+    .compassion {
+      padding-bottom: 70px;
+    }
+    #benefits {
+       padding-top: 70px;
+       padding-bottom: 70px;
+    }
+    .benefits-item h2 {
+      font-size: 35px;
+      padding-bottom: 60px;
+    }
+    .position-relative {
+      margin-bottom: 20px;
+    }
+    .SERMONS {
+      padding-top: 70px;
+      padding-bottom: 60px;
+    }
+    .date h6 {
+       line-height: 0px;
+    }
+    .sermons-text h2 {
+      font-size: 30px;
+      padding-bottom: 40px;
+    }
+    .sermons-part1 {
+       padding: 30px 79px;
+    }
+    .sermons-part1 p {
+       line-height: 16px;
+       padding-bottom: 0px;
+       padding-top: 0px;
+    }
+    .sermons-part1 h3 {
+    font-size: 21px;
+    padding-top: 5px;
+}
+    .visit-text h2 {
+       font-size: 27px;
+       line-height: 40px
+    }
+    .visit-text p {
+      font-size: 15px;
+      padding-right: 56px;
+    }
+ 
+    #blog {
+      padding-top: 60px;
+      padding-bottom: 50px;
+    }
+    .blog-headline h2 {
+      font-size: 30px;
+      padding-bottom: 30px;
+    }
+    .blog-item {
+       margin-bottom: 20px;
+    }
+    .footer-2 h3 {
+       padding-top: 20px;
+    }
+    .footer-3 h3 {
+       padding-top: 20px;
+    }
+    .footer-4 h1 {
+       font-size: 25px;
+       line-height: 35px;
+    }
+    .sub button {
+       font-size: 14px;
+       padding: 23px 35px;
+    }
+    #footer {
+       padding: 30px 0 30px 0;
+    }
+}
+/* sm device start here */
+@media (min-width: 576px) and (max-width: 767.98px){ 
+   .navbar-toggler i{
+        color: #FFF;
+    }
+    .navbar-toggler{
+        border: 0;
+    }
+    .navbar-nav {
+        margin-left: 0px;
+        background: #202026;
+        text-align: center;
+    }
+    .navbar-nav .nav-link {
+        padding: 8px 15px!important;
+    }
+    .btn-main a {
+       padding: 6px 10px;
+       font-size: 14px;
+    }
+    .nav-btn{
+        margin-bottom: 10px;
+    }
+    .header-main h4 {
+        padding-top: 70px;
+   }
+   .header-main p {
+        padding-bottom: 70px;
+   }
+   .header-main p::before {
+       bottom: 105px;
+   }
+   .headline-item {
+       padding-top: 70px;
+   }
+    .headline-box1 {
+       margin-bottom: 20px;
+    }
+    .headline-item h2 {
+      font-size: 40px;
+      line-height: 50px;
+   }
+   .headline-main {
+      padding-bottom: 60px;
+   }
+   .line p {
+      font-size: 15px;
+      padding-bottom: 20px;
+   }
+   .line h2 {
+      font-size: 40px;
+      padding-bottom: 30px;
+   }
+   .line-img .btn a {
+      padding: 14px 24px;
+   }
+   .btn {
+      padding-bottom: 30px;
+   }
+   .compassion {
+      padding-bottom: 60px;
+   }
+   #benefits {
+      padding-top: 70px;
+      padding-bottom: 70px;
+   }
+   .position-relative {
+      margin-bottom: 20px;
+   }
+   .text{
+      bottom: -130px;
+   }
+   .text h2 {
+      font-size: 22px;
+   }
+   .SERMONS {
+      padding-top: 70px;
+      padding-bottom: 70px;
+   }
+   .visit-text h2 {
+      font-size: 42px;
+      line-height: 60px;
+   }
+   .visit-text p {
+      padding-right: 10px;
+   }
+   #blog {
+      padding-top: 70px;
+      padding-bottom: 70px;
+   }
+   .blog-item {
+      margin-bottom: 20px;
+   }
+   .footer-4 h1 {
+      font-size: 25px;
+      line-height: 55px;
+   }
+ }
+ /* md device starts here */
+ @media (min-width: 768px) and (max-width: 991.98px){
+   .btn-main a {
+      padding: 8px 15px;
+   }
+   .header-main h4 {
+        padding-top: 70px;
+   }
+   .header-main p {
+        padding-bottom: 70px;
+   }
+   .header-main p::before {
+       bottom: 105px;
+   }
+   .headline-item {
+       padding-top: 70px;
+   }
+    .headline-box1 {
+       margin-bottom: 20px;
+    }
+    .headline-box1 {
+      padding: 40px;
+   }
+    .headline-item h2 {
+      font-size: 40px;
+      line-height: 50px;
+   }
+   .headline-main {
+      padding-bottom: 60px;
+   }
+   .line p {
+      font-size: 15px;
+      padding-bottom: 20px;
+   }
+   .line h2 {
+      font-size: 40px;
+      padding-bottom: 30px;
+   }
+   .line-img .btn a {
+      padding: 14px 24px;
+   }
+   .btn {
+      padding-bottom: 30px;
+   }
+   .compassion {
+      padding-bottom: 60px;
+   }
+   #benefits {
+      padding-top: 70px;
+      padding-bottom: 70px;
+   }
+   .position-relative {
+      margin-bottom: 20px;
+   }
+   .SERMONS {
+      padding-top: 70px;
+      padding-bottom: 70px;
+   }
+   .visit-text h2 {
+      font-size: 44px;
+      line-height: 50px;
+   }
+   .visit-text p {
+      padding-right: 17px;
+   }
+   #blog {
+      padding-top: 70px;
+      padding-bottom: 70px;
+   }
+   .blog-item {
+      margin-bottom: 20px;
+   }
+   .footer-4 h1 {
+      line-height: 55px;
+   }
+ }
+ /* lg device starts here */
+ @media (min-width: 992px) and (max-width: 1199.98px){
+   .header-main h1 {
+      font-size: 55px;
+      line-height: 60px;
+   }
+   .line-img .btn a {
+      padding: 22px 45px;
+   }
+   .text h2 {
+      font-size: 18px;
+   }
+   .text{
+      bottom: -150px;
+   }
+   .sermons-part1 {
+      padding: 8px 56px;
+   }
+   .sermons-part1 p {
+    padding-bottom: 0px;
+    padding-top: 0px;
+   }
+   .date h6 {
+    line-height: 0px;
+   }
+   .visit-text h2 {
+      font-size: 38px;
+      line-height: 45px;
+   }
+   .visit-text p {
+      padding-right: 23px;
+   }
+   .sub button {
+      padding: 24px 40px;
+   }
+ }
+  /* xl device starts here */
+  @media (min-width: 1200px) and (max-width: 1399.98px){
+   .text{
+      bottom: -130px;
+   }
+   .sermons-part1 p {
+      padding-bottom: 0px;
+      padding-top: 0px;
+   }
+   .sermons-part1 {
+      padding: 32px 91px;
+   }
+  }

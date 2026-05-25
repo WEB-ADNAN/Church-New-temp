@@ -1,0 +1,561 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+a{
+    text-decoration: none;
+}
+ul, ol{
+    list-style-type: none;
+}
+/* nav bar start here */
+nav {
+    background-color: #0D0D0D;
+}
+.navbar-nav .nav-link {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Roboto Condensed", sans-serif;
+    text-transform: uppercase;
+    padding:0 15px!important;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.navbar-nav {
+    margin-left: 50px;
+}
+.navbar {
+    padding:8px 0;
+}
+.btn-main a {
+    background-color: #FFD2A4;
+    padding:11px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #1C1D28;
+    line-height: 16px;
+    font-weight: 400px;
+    font-family: "Roboto Condensed", sans-serif;
+}
+/* header start here */
+#header{
+    background-image: url(/images/Image.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.header-main h4{
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    padding-top: 128px;
+    line-height: 0px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.header-main h1{
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 82px;
+    color: #fff;
+    padding-top: 16px!important;
+    padding-bottom: 32px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.header-main a{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #1C1D28;
+    background-color: #FFD2A4;
+    padding: 24px 64px;
+    border-radius: 12px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.header-main p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #fff;
+    padding-top: 64px;
+    padding-bottom: 128px;
+    padding-left: 30px;
+    position: relative;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.header-main p::before{
+    position: absolute;
+    bottom: 162px;
+    left: 0px;
+    width: 18px;
+    height: 2px;
+    background-color: #FFD2A4;
+    content: '';
+}
+/* headline start here */
+.headline-item{
+    text-align: center;
+    padding-top: 128px;
+    padding-bottom: 64px;
+}
+.headline-item h4{
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.headline-item h2{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 64px;
+    text-transform: uppercase;
+     font-family: "Roboto Condensed", sans-serif;
+
+}
+
+.headline-main{
+    padding-bottom: 122px;
+}
+.headline-box1{
+    padding: 68px;
+    background-color: #FFF5EB;
+    border-bottom: 16px solid #FFD2A4;
+}
+.headline-box1 i{
+    width: 48px;
+    height: 48px;
+    background-color: #FFD2A4;
+    line-height: 48px;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.headline-box1 h2{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 44px;
+    color: #161722;
+    text-transform: uppercase;
+    padding-top: 24px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.headline-box1 p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #161722;
+     font-family: "Roboto Condensed", sans-serif;
+}
+
+/* compassion start here */
+.compassion{
+    padding-bottom: 109px;
+}
+.compassion-main .line h4{
+    color: #161722;
+    font-size: 16px;
+    font-weight: 400;
+     font-family: "Roboto Condensed", sans-serif;
+
+}
+.line h2{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 0px;
+    color: #161722;
+    text-transform: uppercase;
+    padding-bottom: 52px;
+    padding-top: 19px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.line p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #161722;
+    padding: 0 5px;
+    padding-bottom: 56px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.line-img .btn a{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #1C1D28;
+    background-color: #FFD2A4;
+    padding: 24px 64px;
+    border-radius: 12px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.btn{
+    padding-bottom: 70px;
+}
+.image{
+    padding-top: 26px;
+}
+.compassion-bottom h4{
+    padding-top: 64px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #161722;
+    text-transform: uppercase;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.compassion-bottom h2{
+    line-height: 0px;
+    font-size: 32px;
+    font-weight: 700;
+    padding: 16px 0;
+    text-transform: uppercase;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.compassion-bottom a{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #1C1D28;
+     font-family: "Roboto Condensed", sans-serif;
+
+}
+/* benefits start here */
+#benefits{
+    padding-top: 120px;
+    padding-bottom: 106px;
+    background-color: #F5F2F0;
+}
+.benefits-item h4{
+    color: #161722;
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: uppercase;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.benefits-item h2{
+    font-size: 48px;
+    font-weight: 700;
+    color: #161722;
+    text-transform: uppercase;
+    padding: 0 20px;
+    padding-bottom: 92px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.text h2{
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+     font-family: "Roboto Condensed", sans-serif;
+
+}
+.text p{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #fff;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.text{
+    bottom: -100px;
+    padding: 32px;
+    transition: ease-in-out .3s;
+}
+.img::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 40%;
+    bottom: 0;
+    left: 0;
+    background-image: linear-gradient(to top, rgb(6, 6, 6), rgb(0, 0, 0, 0.1));
+    transition: ease-in-out .3s;    
+}
+.img:hover .text{
+    bottom: 0px;
+}
+.img:hover::before{
+    height: 80%;
+}
+.img{
+    overflow: hidden;
+}
+
+/* SERMONS start here */
+.SERMONS{
+    padding-top: 153px;
+    padding-bottom: 128px;
+}
+.sermons-text h5{
+    color: #161722;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 0;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.sermons-text h2{
+    font-size: 44px;
+    font-weight: 700;
+    color: #161722;
+    padding-top: 16px;
+    padding-bottom: 64px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.sermons-part1{
+    background-color: #FFF5EB;
+    padding: 61px 90px;
+}
+.sermons-part1 h5{
+    font-size: 12px;
+    font-weight: 700;
+    color: #DC9853;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.sermons-part1 h3{
+    font-size: 24px;
+    font-weight: 700;
+    padding-top: 16px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.sermons-part1 p{
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 24px;
+    color: black;
+    padding-bottom: 28px;
+    padding-top: 16px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.info span{
+    font-size: 16px;
+    font-weight: 400;
+    color: #161722;
+    padding-bottom: 32px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.info i{
+    color: #161722;
+}
+.info .magni i{
+    transform: rotate(45deg);
+}
+.SERMONS .btn a{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #FFD2A4;
+    background-color: #000;
+    padding: 24px 64px;
+    border-radius: 12px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.SERMONS .btn{
+    padding: 0;
+    padding-top: 47px;
+    padding-bottom: 30px;
+}
+.date{
+    width: 32px;
+    top: 32px;
+    right: 32px;
+}
+.date h6{
+    font-size: 24px;
+    font-weight: 700;
+    color: #161722;
+    line-height: 10px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.date p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #161722;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.SERMONS h1{
+    justify-content: end;
+    font-size: 24px;
+    font-weight: 400;
+    padding-top: 48px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.SERMONS i{
+    width: 24px;
+    color: #1C1D28;
+    padding-top: 5px;
+}
+
+/* visit start here */
+.visit{
+    background-image: url(/images/visit.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 128px 0;
+}
+.visit-main{
+    background-color: #FFFF;
+    padding: 72px 48px;
+    border-bottom: solid 16px #FFD2A4;
+}
+.visit-text h2{
+    font-size: 47px;
+    font-weight: 700;
+    line-height: 64px;
+    color: #161722;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.visit-text p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #161722;
+    padding-right: 140px;
+    padding-bottom: 20px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.visit-text a{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #1C1D28;
+    background-color: #FFD2A4;
+    padding: 24px 64px;
+    border-radius: 12px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+
+/* blog start here */
+#blog{
+    padding-top: 128px;
+    padding-bottom: 128px;
+}
+.blog-headline h4{
+    font-size: 16px;
+    font-weight: 400;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.blog-headline h2{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 64px;
+    color: #161722;
+    padding-bottom: 64px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.blog-item{
+    padding: 48px 32px;
+    background-color: #FFF5EB;
+    border-bottom: 16px solid transparent;
+    transition: ease-in-out .3s;
+}
+.blog-item:hover{
+    border-color: #FFD0A0;
+}
+.blog-item h4{
+    font-size: 12px;
+    font-weight: 700;
+    color: #A54E2B;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.blog-item h2{
+    font-size: 24px;
+    font-weight: 700;
+    color: #161722;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.blog-item p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #161722;
+    padding-bottom: 14px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.blog-item h5{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 15px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+/* footer part starts here */
+
+#footer{
+    background-color: #161722;
+    padding: 64px 0 72px 0;
+}
+.footer-1 p{
+    margin-bottom: 0;
+    padding-bottom: 6px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 400;
+     font-family: "Roboto Condensed", sans-serif;
+}
+h6{
+    padding-top: 16px;
+    padding-bottom: 16px;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 400;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.footer-2 h3{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #FFFF;
+    padding-bottom: 20px;
+     font-family: "Roboto Condensed", sans-serif;
+
+}
+.footer-2 a{
+    display: block;
+    line-height: 0;
+    color: #fff;
+    padding-bottom: 30px;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 400;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.footer-3 h3{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #FFFF;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.footer-3 i{
+    color: #FFD2A4;
+    padding-right: 20px;
+}
+.footer-4 h1{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 44px;
+    color: #FFF;
+    padding-right: 10px;
+     font-family: "Roboto Condensed", sans-serif;
+}
+.sub input::placeholder{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #FFFF;
+}
+.sub input{
+    border: 1px solid rgba(255, 255, 255, 0.314);
+    background-color: transparent;
+    border-radius: 12px;
+    padding: 20px;
+}
+.sub button{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #1C1D28;
+    background-color: #FFD2A4;
+    padding: 24px 64px;
+    border-radius: 16px;
+     font-family: "Roboto Condensed", sans-serif;
+}
